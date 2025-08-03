@@ -1,0 +1,8 @@
+C:\Users\Ehsan\Desktop\project22\Person_Test\bin\Debug\Person_Test.exe.config
+C:\Users\Ehsan\Desktop\project22\Person_Test\bin\Debug\Person_Test.exe
+C:\Users\Ehsan\Desktop\project22\Person_Test\bin\Debug\Person_Test.pdb
+C:\Users\Ehsan\Desktop\project22\Person_Test\obj\Debug\Person_Test.csproj.AssemblyReference.cache
+C:\Users\Ehsan\Desktop\project22\Person_Test\obj\Debug\Person_Test.csproj.SuggestedBindingRedirects.cache
+C:\Users\Ehsan\Desktop\project22\Person_Test\obj\Debug\Person_Test.csproj.CoreCompileInputs.cache
+C:\Users\Ehsan\Desktop\project22\Person_Test\obj\Debug\Person_Test.exe
+C:\Users\Ehsan\Desktop\project22\Person_Test\obj\Debug\Person_Test.pdb
